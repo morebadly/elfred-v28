@@ -1,4 +1,4 @@
-# Elfred V28
+# Elfred V28 
 
 Windows 本地业务入口：`npm run dev:local`，打开 `http://127.0.0.1:3000/v28`。原版界面连接本地 API、SQLite 和执行 Worker。
 
